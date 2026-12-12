@@ -8,6 +8,9 @@ terminal résumé itself lives in the `pidoshva.github.io` repo (`js/resume.js`,
 - Hosted on GitHub Pages from `main` (root), custom domain via `CNAME` → `geleus.io`.
 - `countdown/` is a separate, unrelated PWA (trip countdown + Scriptable widget) served at
   geleus.io/countdown/ — leave it alone.
+- `geofinder/` is generated, not hand-written: `geofinder web --export ./geofinder` from the
+  [geofinder](https://github.com/pidoshva/geofinder) repo. It runs entirely in the browser on the
+  visitor's own Gemini / Cloud Vision keys. Re-export after changing the web UI there.
 - `index.xml`, `sitemap.xml`, `categories/`, `tags/` are leftover Hugo feeds from the old build; harmless.
 
 **Roadmap for this domain (api.geleus.io + dashboard first):** see [`PLAN.md`](PLAN.md).
